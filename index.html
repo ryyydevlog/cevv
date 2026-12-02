@@ -3,153 +3,374 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cevv — Young developer</title>
-  <meta name="description" content="Cevv's personal digital home: projects, writing, and links." />
-  <style>
-    /* =========================================
-       Cevv landing page
-       Change --accent to change the whole vibe.
-       ========================================= */
-    :root {
-      --bg: #101014;
-      --surface: #17171d;
-      --text: #e8e6e1;
-      --muted: #a3a1a0;
-      --accent: #b8a47e;
-      --border: #2a2a33;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 2rem 1.25rem;
-      background:
-        radial-gradient(circle at 20% 15%, rgba(184, 164, 126, 0.09), transparent 40%),
-        var(--bg);
-      color: var(--text);
-      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-      line-height: 1.6;
-      text-align: center;
-    }
-
-    .home {
-      max-width: 620px;
-      width: 100%;
-    }
-
-    .avatar {
-      width: 88px;
-      height: 88px;
-      margin: 0 auto 1.5rem;
-      border-radius: 50%;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      display: grid;
-      place-items: center;
-      color: var(--muted);
-      font-size: 0.8rem;
-      overflow: hidden;
-    }
-
-    /* Replace this span with:
-       <img src="your-photo.jpg" alt="Cevv" /> */
-    .avatar span { padding: 0 0.5rem; }
-
-    h1 {
-      margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2.4rem, 7vw, 3.4rem);
-      font-weight: 600;
-      letter-spacing: -0.02em;
-    }
-
-    .accent { color: var(--accent); }
-
-    .intro {
-      margin: 1rem auto 2.25rem;
-      max-width: 30rem;
-      color: var(--muted);
-      font-size: 1.05rem;
-    }
-
-    .links {
-      display: grid;
-      gap: 0.7rem;
-    }
-
-    .links a {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      padding: 1rem 1.15rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      color: var(--text);
-      text-decoration: none;
-      transition: transform 0.18s ease, border-color 0.18s ease, color 0.18s ease;
-    }
-
-    .links a:hover,
-    .links a:focus-visible {
-      transform: translateY(-2px);
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    .links a span:last-child {
-      color: var(--muted);
-      transition: color 0.18s ease;
-    }
-
-    .links a:hover span:last-child,
-    .links a:focus-visible span:last-child {
-      color: var(--accent);
-    }
-
-    footer {
-      margin-top: 2.5rem;
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-
-    @media (max-width: 480px) {
-      .links a { padding: 0.9rem 1rem; }
-    }
-  </style>
+  <title>Ashhhhhhhhh — Developer &amp; Designer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <main class="home">
-    <!-- Replace this with your photo later -->
-    <div class="avatar">
-      <img src="pruyy.jpg" alt="Cevv" />
+  <div id="app" class="app-shell">
+    <!-- Top Header Bar -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="topbar-left">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span id="headerBrandName" class="brand-name">Ashhhhhhhhh</span>
+          <span class="brand-sep">/</span>
+          <span id="headerRoleBadge" class="brand-role">Developer &amp; Designer</span>
+        </div>
+
+        <nav class="view-tabs" aria-label="Portfolio sections">
+          <button type="button" class="tab-btn active" data-view="home">Home</button>
+          <button type="button" class="tab-btn" data-view="skills">Skills</button>
+          <button type="button" class="tab-btn" data-view="projects">Projects</button>
+        </nav>
+
+        <div class="topbar-actions">
+          <button type="button" id="openCustomizeBtn" class="ghost-btn">
+            <span class="btn-icon" aria-hidden="true">✎</span>
+            <span>Customize</span>
+          </button>
+          <button type="button" id="openContactTopBtn" class="solid-purple-btn">
+            Let’s Talk
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- =========================================================
+         VIEW 1: HOME (Light Lavender-White Hero + 2x2 Impressive Works + CTA + Black Footer)
+         ========================================================= -->
+    <main id="view-home" class="portfolio-view active">
+      <!-- Hero Section -->
+      <section class="home-hero-zone">
+        <div class="container">
+          <div class="hero-stage">
+            <h1 id="heroHeadline" class="hero-display-title">
+              <span class="hero-title-part hero-title-left">Creative Developer &amp;</span>
+              <span class="hero-title-part hero-title-right">Designer</span>
+            </h1>
+
+            <div class="portrait-frame-wrap" title="Click Customize to upload your own photo">
+              <div class="portrait-glow" aria-hidden="true"></div>
+              <div class="portrait-card">
+                <img
+                  id="heroPortraitImg"
+                  src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 720'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23f5f3ff'/%3E%3Cstop offset='55%25' stop-color='%23ede9fe'/%3E%3Cstop offset='100%25' stop-color='%23ddd6fe'/%3E%3C/linearGradient%3E%3ClinearGradient id='shirt' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23ffffff'/%3E%3Cstop offset='100%25' stop-color='%23f3f0ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='600' height='720' fill='url(%23bg)'/%3E%3Ccircle cx='300' cy='250' r='175' fill='%237c3aed' opacity='0.12'/%3E%3Cg fill='%2318181b'%3E%3Cellipse cx='300' cy='255' rx='92' ry='112'/%3E%3Cpath d='M202 225c4-76 52-122 104-122 58 0 102 42 104 118-16-24-36-38-58-42-14 16-34 24-58 24-28 0-50-10-66-28-14 14-22 30-26 50z'/%3E%3Crect x='272' y='352' width='56' height='58' rx='22' fill='%2327272a'/%3E%3Cpath d='M138 720c8-158 72-242 162-242s154 84 162 242z' fill='url(%23shirt)' stroke='%23e4e4e7' stroke-width='3'/%3E%3Cpath d='M254 478l46 58 46-58' fill='none' stroke='%237c3aed' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='267' cy='252' r='7' fill='%23ffffff'/%3E%3Ccircle cx='333' cy='252' r='7' fill='%23ffffff'/%3E%3Cpath d='M282 298q18 14 36 0' fill='none' stroke='%23ffffff' stroke-width='5' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E"
+                  alt="Developer portrait"
+                />
+              </div>
+
+              <!-- Floating Social / Quick Pill Strip below Portrait -->
+              <div class="hero-social-pill" aria-label="Quick links">
+                <button type="button" class="social-mini-btn" data-jump="projects" title="View Projects">⌘</button>
+                <button type="button" class="social-mini-btn" data-jump="skills" title="View Skills">✦</button>
+                <button type="button" class="social-mini-btn" data-copy-email title="Copy Email">@</button>
+                <button type="button" class="social-mini-btn" data-open-contact title="Send Message">↗</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bio + Stat Callout Row -->
+          <div class="hero-bio-row">
+            <div class="hero-bio-col">
+              <p id="heroBioText" class="hero-bio-text">
+                Driven by curiosity and a love for design, I craft clean, functional, and expressive digital experiences. As a builder and creator, I’m always experimenting, shipping, and exploring bold ideas.
+              </p>
+              <button type="button" class="inline-link-btn" data-jump="skills">
+                More about me <span aria-hidden="true">→</span>
+              </button>
+            </div>
+
+            <div class="hero-callout-col">
+              <div class="purple-callout-card">
+                <span class="callout-label">CRAFT FOCUS</span>
+                <p id="heroCalloutText" class="callout-text">
+                  Turning chaotic concepts into crisp interfaces, interactive web apps, and memorable visual systems.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Impressive Works (2x2 Grid) -->
+      <section class="home-works-zone">
+        <div class="container">
+          <div class="section-heading-row">
+            <div>
+              <h2 class="section-title-dark">Impressive Works</h2>
+              <p class="section-subtitle-muted">Selected builds, interfaces, and creative experiments.</p>
+            </div>
+            <button type="button" class="outline-purple-btn" data-jump="projects">
+              Explore All Projects →
+            </button>
+          </div>
+
+          <div id="homeWorksGrid" class="works-grid-2x2"></div>
+        </div>
+      </section>
+
+      <!-- Shared CTA + Oversized Black Footer -->
+      <div class="home-footer-mount"></div>
+    </main>
+
+    <!-- =========================================================
+         VIEW 2: SKILLS (Deep Black + Purple Accents Bento Matrix)
+         ========================================================= -->
+    <main id="view-skills" class="portfolio-view">
+      <section class="skills-dark-stage">
+        <div class="container">
+          <div class="skills-header">
+            <span class="purple-pill-badge">SKILLS &amp; STACK</span>
+            <h1 class="skills-hero-title">
+              Skills that fuel my <span class="purple-gradient-text">passion</span>
+            </h1>
+            <p class="skills-hero-sub">
+              A structured toolkit spanning interface engineering, motion design, full-stack architecture, and rapid product prototyping.
+            </p>
+          </div>
+
+          <!-- Compact Quick-Bar above Bento -->
+          <div class="skills-quickbar">
+            <div class="quickbar-item">
+              <span class="quickbar-dot"></span>
+              <span>UI Architecture &amp; Design Systems</span>
+            </div>
+            <div class="quickbar-item">
+              <span class="quickbar-dot"></span>
+              <span>Interactive Web &amp; Motion</span>
+            </div>
+            <div class="quickbar-item">
+              <span class="quickbar-dot"></span>
+              <span>APIs, Databases &amp; Deployment</span>
+            </div>
+          </div>
+
+          <!-- Bento Grid -->
+          <div id="skillsBentoGrid" class="bento-grid"></div>
+        </div>
+      </section>
+
+      <div class="skills-footer-mount"></div>
+    </main>
+
+    <!-- =========================================================
+         VIEW 3: PROJECTS (Clean White Showcase + Filterable Grid)
+         ========================================================= -->
+    <main id="view-projects" class="portfolio-view">
+      <section class="projects-light-stage">
+        <div class="container">
+          <div class="projects-header">
+            <div>
+              <span class="purple-soft-tag">PROJECT ARCHIVE</span>
+              <h1 class="projects-hero-title">
+                welcome to my realm of <span class="purple-text">wild projects</span> and awesome creations
+              </h1>
+            </div>
+
+            <div id="projectFilterBar" class="filter-pills" role="tablist" aria-label="Filter projects">
+              <button type="button" class="filter-pill active" data-filter="all">All Works</button>
+              <button type="button" class="filter-pill" data-filter="web">Web Apps</button>
+              <button type="button" class="filter-pill" data-filter="ai">AI Interfaces</button>
+              <button type="button" class="filter-pill" data-filter="ui">UI &amp; Landing</button>
+            </div>
+          </div>
+
+          <div id="projectsArchiveGrid" class="projects-grid-2col"></div>
+        </div>
+      </section>
+
+      <div class="projects-footer-mount"></div>
+    </main>
+  </div>
+
+  <!-- Shared CTA + Black Oversized Footer Template -->
+  <template id="sharedCtaFooterTemplate">
+    <section class="cta-band">
+      <div class="container">
+        <div class="cta-row">
+          <div class="cta-copy">
+            <h2 class="cta-heading">Got a project in mind?</h2>
+            <p class="cta-sub">Let’s talk</p>
+            <div class="cta-meta-links">
+              <button type="button" class="meta-copy-btn" data-copy-email title="Click to copy email">
+                <span class="meta-label">Email:</span>
+                <span class="meta-email-value">hello@ashhhhhhhhh.dev</span>
+                <span class="copy-chip">Copy</span>
+              </button>
+              <span class="meta-divider">•</span>
+              <button type="button" class="meta-copy-btn" data-copy-phone title="Click to copy phone">
+                <span class="meta-label">Phone:</span>
+                <span class="meta-phone-value">+60 12-345 6789</span>
+                <span class="copy-chip">Copy</span>
+              </button>
+            </div>
+          </div>
+
+          <button type="button" class="purple-circle-cta" data-open-contact aria-label="Get in touch">
+            <span class="circle-cta-text">Get in<br />touch</span>
+            <span class="circle-cta-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="black-oversized-footer">
+      <div class="footer-top-bar">
+        <div class="container footer-top-inner">
+          <p class="footer-tagline">
+            your friendly <span class="purple-text-bright">chaos creator</span>
+          </p>
+          <button type="button" class="scroll-top-circle" data-scroll-top aria-label="Scroll back to top" title="Back to top">
+            ↑
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-display-wrap">
+        <div class="footer-giant-word" aria-label="Display handle">Ashhhhhhhhh</div>
+      </div>
+    </footer>
+  </template>
+
+  <!-- Project Case Study Modal -->
+  <div id="projectModal" class="modal-backdrop" hidden aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle">
+      <button type="button" id="closeProjectModal" class="modal-close-btn" aria-label="Close modal">✕</button>
+      <div id="modalPreviewBanner" class="modal-preview-banner"></div>
+      <div class="modal-body">
+        <div class="modal-meta-top">
+          <span id="modalProjectCategory" class="purple-soft-tag">Category</span>
+          <span id="modalProjectYear" class="modal-year">2026</span>
+        </div>
+        <h2 id="modalProjectTitle" class="modal-title">Project Title</h2>
+        <p id="modalProjectDesc" class="modal-desc"></p>
+        <div id="modalProjectTags" class="modal-tags"></div>
+        <div class="modal-highlights-box">
+          <h3>Key Highlights</h3>
+          <ul id="modalProjectHighlights"></ul>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="solid-purple-btn" data-open-contact>Start a Similar Build</button>
+          <button type="button" id="modalDoneBtn" class="ghost-btn">Close Preview</button>
+        </div>
+      </div>
     </div>
+  </div>
 
-    <h1>Greetings,<span class="accent">cevv</span>.</h1>
+  <!-- Contact Drawer / Modal -->
+  <div id="contactModal" class="modal-backdrop" hidden aria-hidden="true">
+    <div class="modal-card contact-modal-card" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+      <button type="button" id="closeContactModal" class="modal-close-btn" aria-label="Close contact form">✕</button>
+      <span class="purple-soft-tag">START A CONVERSATION</span>
+      <h2 id="contactModalTitle" class="modal-title">Let’s build something bold</h2>
+      <p class="modal-desc">
+        Tell me about your product, landing page, or idea. I’ll get back to you with next steps.
+      </p>
 
-    <p class="intro">
-      developer &amp; writer. I make things with code, write poems,
-      and share the stuff I’m curious about.
-    </p>
+      <form id="contactForm" class="contact-form">
+        <div class="form-row-2">
+          <label class="form-field">
+            <span>Your Name</span>
+            <input type="text" name="name" placeholder="Alex Rivera" required />
+          </label>
+          <label class="form-field">
+            <span>Email Address</span>
+            <input type="email" name="email" placeholder="alex@studio.com" required />
+          </label>
+        </div>
 
-    <!-- Replace every # with your real link -->
-    <nav class="links" aria-label="My links">
-      <a href="#projects">Projects <span>&rarr;</span></a>
-      <a href="#writing">Writing <span>&rarr;</span></a>
-      <a href="https://instagram.com/rye.archieve">Instagram <span>&rarr;</span></a>
-      <a href="https://github.com/ryyy.devlog">Github <span>&rarr;</span></a>
-      <a href="https://youtube.com/@ryyy.devlog">Youtube <span>&rarr;</span></a>
-      <a href="https://tiktok.com/@ryyyarchive">Tiktok <span>&rarr;</span></a>
-      <a href="https://discord.gg/WTJfKGdb">Discord <span>&rarr;</span></a>
-      <a href="mailto:ryyy.devlog@gmail.com">Email <span>&rarr;</span></a>
-    </nav>
+        <label class="form-field">
+          <span>What are we building?</span>
+          <select name="topic">
+            <option value="Web Application">Web Application</option>
+            <option value="Landing Page & UI">Landing Page &amp; UI</option>
+            <option value="AI Chat / Workflow UI">AI Chat / Workflow UI</option>
+            <option value="Design System / Frontend">Design System / Frontend</option>
+          </select>
+        </label>
 
-    <footer>&copy; cevv &middot; my little corner of the internet</footer>
-  </main>
+        <label class="form-field">
+          <span>Project Brief</span>
+          <textarea name="message" rows="4" placeholder="Share goals, timeline, or links..." required></textarea>
+        </label>
+
+        <div class="modal-actions">
+          <button type="submit" class="solid-purple-btn">Send Inquiry</button>
+          <span id="contactStatusMsg" class="status-inline-msg" aria-live="polite"></span>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Live Customization Drawer -->
+  <div id="customizeModal" class="modal-backdrop" hidden aria-hidden="true">
+    <div class="modal-card customize-modal-card" role="dialog" aria-modal="true" aria-labelledby="customizeModalTitle">
+      <button type="button" id="closeCustomizeModal" class="modal-close-btn" aria-label="Close customizer">✕</button>
+      <span class="purple-soft-tag">LIVE PERSONALIZATION</span>
+      <h2 id="customizeModalTitle" class="modal-title">Customize Your Portfolio</h2>
+      <p class="modal-desc">
+        Update your name, role, portrait photo, tagline, and contact info in real time.
+      </p>
+
+      <form id="customizeForm" class="contact-form">
+        <div class="form-row-2">
+          <label class="form-field">
+            <span>Display Name / Footer Word</span>
+            <input type="text" id="inputDisplayName" required />
+          </label>
+          <label class="form-field">
+            <span>Role / Title</span>
+            <input type="text" id="inputRoleTitle" required />
+          </label>
+        </div>
+
+        <label class="form-field">
+          <span>Footer Tagline</span>
+          <input type="text" id="inputTagline" placeholder="your friendly chaos creator" required />
+        </label>
+
+        <label class="form-field">
+          <span>Hero Bio</span>
+          <textarea id="inputBio" rows="3" required></textarea>
+        </label>
+
+        <div class="form-row-2">
+          <label class="form-field">
+            <span>Contact Email</span>
+            <input type="email" id="inputEmail" required />
+          </label>
+          <label class="form-field">
+            <span>Contact Phone</span>
+            <input type="text" id="inputPhone" required />
+          </label>
+        </div>
+
+        <label class="form-field">
+          <span>Upload Portrait Photo</span>
+          <div class="upload-row">
+            <input type="file" id="inputPhotoFile" accept="image/*" />
+            <button type="button" id="resetPhotoBtn" class="ghost-btn small-btn">Reset Photo</button>
+          </div>
+        </label>
+
+        <div class="modal-actions between">
+          <button type="button" id="resetAllDefaultsBtn" class="ghost-btn">Reset All Defaults</button>
+          <button type="submit" class="solid-purple-btn">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBanner" class="toast-banner" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
 </body>
 </html>
+Processed and analysed in code
